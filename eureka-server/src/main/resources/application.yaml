@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: eureka-server
+
+server:
+  port: 8761
+
+eureka:
+  client:
+    register-with-eureka: false # tat di che do dang ky chinh minh
+    fetch-registry: false # ko lay cac eureka client ve eureka server lam gi ca
